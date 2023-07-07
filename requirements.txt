@@ -1,0 +1,11 @@
+numpy
+pandas
+sklearn
+scikit-learn
+matplotlib
+seaborn
+scipy
+joblib
+jupyter
+keras
+category_encoders
